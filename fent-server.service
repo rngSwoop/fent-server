@@ -1,0 +1,12 @@
+[Unit]
+Description=Fent Receiver Server
+After=network.target
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/fent_receiver
+ExecStart=/usr/bin/python /home/pi/fent_receiver/server.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
